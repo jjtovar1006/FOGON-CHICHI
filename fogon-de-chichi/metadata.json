@@ -1,0 +1,5 @@
+{
+  "name": "FOGON DE CHICHI",
+  "description": "A cost and profit management system designed for the Venezuelan economy. It allows users to manually set the daily USD exchange rate, register products with costs in bolívares, and calculate selling prices and profits in both bolívares and dollars.",
+  "requestFramePermissions": []
+}

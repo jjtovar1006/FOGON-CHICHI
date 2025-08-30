@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale-1.0" />
+    <title>SysVen - Gestión de Costos Venezuela</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/heroicons/2.1.3/24/outline/heroicons.min.css" integrity="sha512-4S45y4yRA1un24iPQR4L1s2gKx3nL6w5sDbr4aLg34KkP8k1TFBz2Dn4/z8P2p5J2Q3RcdF2o7C3o9iVFEiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1"
+  }
+}
+</script>
+<style>
+    .input {
+        @apply w-full px-3 py-2 border border-slate-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500;
+    }
+    .btn-success {
+        @apply w-full bg-green-600 text-white font-bold py-2 px-4 rounded-md hover:bg-green-700 transition duration-300 disabled:bg-slate-400 disabled:cursor-not-allowed;
+    }
+    .btn-secondary {
+        @apply w-full bg-slate-600 text-white font-bold py-2 px-4 rounded-md hover:bg-slate-700 transition duration-300 disabled:bg-slate-400 disabled:cursor-not-allowed;
+    }
+    .btn-primary-small {
+         @apply bg-blue-600 text-white font-bold py-1 px-3 rounded-md hover:bg-blue-700 text-sm transition duration-300 disabled:bg-slate-400 disabled:cursor-not-allowed;
+    }
+    .btn-danger-small {
+         @apply bg-red-600 text-white font-bold py-1 px-3 rounded-md hover:bg-red-700 text-sm transition duration-300 disabled:bg-slate-400 disabled:cursor-not-allowed;
+    }
+</style>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
